@@ -6,7 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace PDFMerger.Model
+namespace FileAssist.Model
 {
     public class ToolModel
     {

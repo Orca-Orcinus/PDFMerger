@@ -14,7 +14,7 @@ using System.Windows.Navigation;
 using System.Windows.Shapes;
 using MahApps.Metro.Controls;
 
-namespace PDFMerger
+namespace FileAssist
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

@@ -5,7 +5,7 @@ using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using System.Text;
 
-namespace PDFMerger.ViewModel
+namespace FileAssist.ViewModel
 {
     public class ViewModelBase : INotifyPropertyChanged
     {

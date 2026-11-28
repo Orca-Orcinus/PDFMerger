@@ -1,11 +1,11 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using PDFMerger.Model;
+using FileAssist.Model;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace PDFMerger.ViewModel
+namespace FileAssist.ViewModel
 {
     public partial class ToolViewModel : ViewModelBase
     {
